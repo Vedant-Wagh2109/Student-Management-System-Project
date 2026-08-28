@@ -1,0 +1,244 @@
+.hod-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f4f7fc;
+  box-sizing: border-box;
+}
+
+.hod-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.hod-header h1 {
+  margin: 0;
+  flex: 1;
+  font-size: 28px;
+  color: #1e293b;
+}
+
+.hod-back-button {
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.hod-back-button:hover {
+  background: #1d4ed8;
+}
+
+.hod-add-button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 9px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hod-add-button:hover {
+  background: #1d4ed8;
+}
+
+.hod-list {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.hod-list-header,
+.hod-row {
+  display: grid;
+  grid-template-columns: 1.2fr 1.5fr 1.3fr 1fr;
+  gap: 20px;
+  padding: 17px 22px;
+  align-items: center;
+}
+
+.hod-list-header {
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+}
+
+.hod-row {
+  border-bottom: 1px solid #e5e7eb;
+  color: #334155;
+}
+
+.hod-row:last-child {
+  border-bottom: none;
+}
+
+.hod-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.hod-edit-button,
+.hod-delete-button {
+  padding: 8px 13px;
+  border: none;
+  border-radius: 7px;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hod-edit-button {
+  background: #2563eb;
+}
+
+.hod-edit-button:hover {
+  background: #1d4ed8;
+}
+
+.hod-delete-button {
+  background: #dc2626;
+}
+
+.hod-delete-button:hover {
+  background: #b91c1c;
+}
+
+.hod-empty {
+  padding: 35px;
+  text-align: center;
+  color: #64748b;
+}
+
+.hod-form-card {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.hod-form-card h2 {
+  margin: 0 0 25px;
+  color: #1e293b;
+}
+
+.hod-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.hod-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.hod-form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.hod-form-group input,
+.hod-form-group select {
+  width: 100%;
+  padding: 11px 13px;
+  box-sizing: border-box;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: white;
+  color: #1e293b;
+  font-size: 14px;
+  outline: none;
+}
+
+.hod-form-group input:focus,
+.hod-form-group select:focus {
+  border-color: #2563eb;
+}
+
+.hod-full-width {
+  grid-column: 1 / -1;
+}
+
+.hod-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.hod-cancel-button,
+.hod-save-button {
+  padding: 11px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hod-cancel-button {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.hod-cancel-button:hover {
+  background: #d1d5db;
+}
+
+.hod-save-button {
+  background: #2563eb;
+  color: white;
+}
+
+.hod-save-button:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 800px) {
+  .hod-page {
+    padding: 20px;
+  }
+
+  .hod-list-header {
+    display: none;
+  }
+
+  .hod-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 18px;
+  }
+
+  .hod-actions {
+    margin-top: 8px;
+  }
+
+  .hod-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hod-full-width {
+    grid-column: auto;
+  }
+
+  .hod-header {
+    flex-wrap: wrap;
+  }
+
+  .hod-header h1 {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,356 @@
+.attendance-page {
+  min-height: 100vh;
+  padding: 34px 26px;
+  box-sizing: border-box;
+}
+
+.attendance-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.attendance-header h1 {
+  margin: 0;
+  font-size: clamp(1.6rem, 2.2vw, 2.4rem);
+  color: var(--secondary);
+}
+
+.attendance-back-button {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 12px;
+  background: white;
+  color: var(--secondary);
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.attendance-back-button:hover {
+  background: #f8fafc;
+}
+
+.attendance-tabs {
+  max-width: 900px;
+  margin: 0 auto 24px;
+  display: flex;
+  gap: 12px;
+}
+
+.attendance-tab-btn {
+  padding: 12px 22px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: white;
+  color: #334155;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.attendance-tab-btn.active {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 6px 18px rgba(2, 132, 199, 0.3);
+}
+
+.attendance-card {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}
+
+.attendance-card h2 {
+  margin-top: 0;
+  margin-bottom: 24px;
+  color: var(--secondary);
+  font-size: 1.35rem;
+}
+
+.attendance-form {
+  display: grid;
+  gap: 20px;
+}
+
+.attendance-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.attendance-field label {
+  font-weight: 700;
+  font-size: 0.82rem;
+  color: var(--secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.attendance-field select {
+  padding: 12px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  background: #f8fafc;
+  outline: none;
+}
+
+.attendance-field select:focus {
+  border-color: var(--primary);
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(2, 132, 199, 0.1);
+}
+
+.generate-code-button {
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 6px;
+  box-shadow: 0 6px 18px rgba(2, 132, 199, 0.25);
+}
+
+.generate-code-button:hover {
+  background: linear-gradient(135deg, var(--primary-strong), var(--accent));
+}
+
+.generate-code-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.attendance-error {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--danger-bg);
+  color: var(--danger);
+  font-weight: 600;
+  border: 1px solid #fecaca;
+}
+
+.attendance-code-box {
+  margin-top: 28px;
+  padding: 28px 24px;
+  text-align: center;
+  border-radius: 18px;
+  background: var(--primary-soft);
+  border: 2px dashed var(--primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.attendance-code-box p {
+  margin: 0;
+  color: #475569;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
+.attendance-code-box h3 {
+  margin: 12px 0;
+  font-size: clamp(2.4rem, 4vw, 3.2rem);
+  letter-spacing: 8px;
+  color: var(--primary-strong);
+  font-weight: 800;
+  font-family: monospace;
+}
+
+.attendance-code-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.copy-code-btn,
+.end-session-btn {
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+}
+
+.copy-code-btn {
+  background: var(--primary);
+  color: white;
+}
+
+.copy-code-btn:hover {
+  background: var(--primary-strong);
+}
+
+.end-session-btn {
+  background: var(--danger-bg);
+  color: var(--danger);
+  border: 1px solid #fecaca;
+}
+
+.end-session-btn:hover {
+  background: #fecaca;
+}
+
+.attendance-code-box span {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.history-sessions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.history-session-card {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  background: white;
+  transition: all 0.2s ease;
+}
+
+.history-session-header {
+  padding: 18px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  background: #f8fafc;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.history-session-header:hover {
+  background: #f1f5f9;
+}
+
+.history-session-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.history-session-info h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--secondary);
+}
+
+.history-meta-tags {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 0.82rem;
+  color: var(--muted);
+  flex-wrap: wrap;
+}
+
+.history-badge {
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
+
+.badge-theory {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.badge-practical {
+  background: #ccfbf1;
+  color: #0f766e;
+}
+
+.history-session-stats {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.history-present-count {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--success);
+  background: var(--success-bg);
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid #bbf7d0;
+}
+
+.history-expand-icon {
+  font-size: 0.95rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.history-attendees-section {
+  padding: 20px 22px;
+  border-top: 1px solid var(--line);
+  background: white;
+}
+
+.history-attendees-section h4 {
+  margin: 0 0 14px;
+  font-size: 0.88rem;
+  color: var(--secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.attendees-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.attendees-table th {
+  text-align: left;
+  padding: 10px 14px;
+  background: #f8fafc;
+  color: var(--muted);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-bottom: 1px solid var(--line);
+}
+
+.attendees-table td {
+  padding: 11px 14px;
+  border-bottom: 1px solid #f1f5f9;
+  color: var(--secondary);
+}
+
+.attendees-table tr:last-child td {
+  border-bottom: none;
+}
+
+.empty-attendees {
+  text-align: center;
+  padding: 20px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}

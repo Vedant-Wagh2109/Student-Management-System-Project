@@ -1,0 +1,5 @@
+enrollment_number,roll_number,full_name,gender,current_year,current_semester,email,password,phone_number,address
+EN2026101,101,Aarav Sharma,Male,First Year,1,aarav.sharma@college.edu,pass123,9876543210,Pune Maharashtra
+EN2026102,102,Ananya Patil,Female,First Year,1,ananya.patil@college.edu,pass123,9876543211,Kothrud Pune
+EN2026103,103,Rohan Deshmukh,Male,First Year,1,rohan.deshmukh@college.edu,pass123,9876543212,Shivajinagar Pune
+EN2026104,104,Pooja Kulkarni,Female,First Year,1,pooja.kulkarni@college.edu,pass123,9876543213,Hadapsar Pune
